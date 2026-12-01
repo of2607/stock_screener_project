@@ -27118,5 +27118,95 @@
       "json": "datas/merged_data/json/115-etf_dividend.json"
     },
     "total_rows": 482
+  },
+  {
+    "year": "114",
+    "report": "balance_sheet",
+    "timestamp": "2026-12-01T08:29:07",
+    "files": {
+      "csv": "datas/merged_data/csv/114-balance_sheet.csv",
+      "json": "datas/merged_data/json/114-balance_sheet.json"
+    },
+    "total_rows": 3030
+  },
+  {
+    "year": "115",
+    "report": "balance_sheet",
+    "timestamp": "2026-12-01T08:38:09",
+    "files": {
+      "csv": "datas/merged_data/csv/115-balance_sheet.csv",
+      "json": "datas/merged_data/json/115-balance_sheet.json"
+    },
+    "total_rows": 1984
+  },
+  {
+    "year": "114",
+    "report": "income_statement",
+    "timestamp": "2026-12-01T08:45:11",
+    "files": {
+      "csv": "datas/merged_data/csv/114-income_statement.csv",
+      "json": "datas/merged_data/json/114-income_statement.json"
+    },
+    "total_rows": 870
+  },
+  {
+    "year": "115",
+    "report": "income_statement",
+    "timestamp": "2026-12-01T08:51:48",
+    "files": {
+      "csv": "datas/merged_data/csv/115-income_statement.csv",
+      "json": "datas/merged_data/json/115-income_statement.json"
+    },
+    "total_rows": 18
+  },
+  {
+    "year": "114",
+    "report": "cash_flow",
+    "timestamp": "2026-12-01T09:02:33",
+    "files": {
+      "csv": "datas/merged_data/csv/114-cash_flow.csv",
+      "json": "datas/merged_data/json/114-cash_flow.json"
+    },
+    "total_rows": 3038
+  },
+  {
+    "year": "115",
+    "report": "cash_flow",
+    "timestamp": "2026-12-01T09:10:19",
+    "files": {
+      "csv": "datas/merged_data/csv/115-cash_flow.csv",
+      "json": "datas/merged_data/json/115-cash_flow.json"
+    },
+    "total_rows": 1809
+  },
+  {
+    "year": "115",
+    "report": "dividend",
+    "timestamp": "2026-12-01T09:12:08",
+    "files": {
+      "csv": "datas/merged_data/csv/115-dividend.csv",
+      "json": "datas/merged_data/json/115-dividend.json"
+    },
+    "total_rows": 108
+  },
+  {
+    "year": "114",
+    "report": "etf_dividend",
+    "timestamp": "2026-12-01T09:12:13",
+    "files": {
+      "csv": "datas/merged_data/csv/114-etf_dividend.csv",
+      "json": "datas/merged_data/json/114-etf_dividend.json"
+    },
+    "total_rows": 890
+  },
+  {
+    "year": "115",
+    "report": "etf_dividend",
+    "timestamp": "2026-12-01T09:12:15",
+    "files": {
+      "csv": "datas/merged_data/csv/115-etf_dividend.csv",
+      "json": "datas/merged_data/json/115-etf_dividend.json"
+    },
+    "total_rows": 517
   }
 ]
