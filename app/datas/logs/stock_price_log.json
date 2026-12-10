@@ -3268,5 +3268,15 @@
       "json": "datas/merged_data/json/latest_stock_prices.json"
     },
     "total_rows": 27921
+  },
+  {
+    "year": "current",
+    "report": "stock_prices",
+    "timestamp": "2026-12-10T08:10:48",
+    "files": {
+      "csv": "datas/merged_data/csv/latest_stock_prices.csv",
+      "json": "datas/merged_data/json/latest_stock_prices.json"
+    },
+    "total_rows": 28478
   }
 ]
